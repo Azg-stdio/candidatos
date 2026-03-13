@@ -1,0 +1,31 @@
+---
+import SourceLink from '../common/SourceLink.astro';
+
+interface Detalle {
+  punto: string;
+  fuente: { texto: string; url: string };
+}
+
+interface Posicion {
+  resumen: string;
+  detalles: Detalle[];
+  fuente: { texto: string; url: string };
+}
+
+interface Props {
+  nombre: string;
+  posicion: Posicion;
+}
+
+const { nombre, posicion } = Astro.props;
+---
+
+<div class="comparison-column">
+  <p class="comparison-column-name">{nombre}</p>
+  <p class="comparison-column-summary">{posicion.resumen} <SourceLink fuente={posicion.fuente} /></p>
+  {posicion.detalles.map((detalle) => (
+    <div class="comparison-detail">
+      <span>{detalle.punto} <SourceLink fuente={detalle.fuente} /></span>
+    </div>
+  ))}
+</div>

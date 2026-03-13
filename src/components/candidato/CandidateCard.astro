@@ -1,0 +1,122 @@
+---
+interface Props {
+  nombre: string;
+  slug: string;
+  partido: string;
+  coalicion?: string;
+  formulaVicepresidencial?: string;
+  foto: string;
+  resumen: string;
+}
+
+const { nombre, slug, partido, coalicion, formulaVicepresidencial, foto, resumen } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<article class="candidate-card card">
+  <div class="candidate-photo-wrapper">
+    <img src={`${base}${foto.startsWith('/') ? foto.slice(1) : foto}`} alt={`Foto de ${nombre}`} class="candidate-photo" loading="lazy" />
+  </div>
+  <div class="candidate-info">
+    <h3 class="candidate-name">{nombre}</h3>
+    <p class="candidate-party">{partido}{coalicion && coalicion !== partido ? ` · ${coalicion}` : ''}</p>
+    {formulaVicepresidencial && (
+      <p class="candidate-vp">Fórmula VP: {formulaVicepresidencial}</p>
+    )}
+    <p class="candidate-summary">{resumen}</p>
+    <div class="candidate-links">
+      <a href={`${base}candidatos/${slug}/`} class="btn btn-primary">Ver perfil</a>
+      <a href={`${base}propuestas/${slug}/`} class="btn btn-secondary">Propuestas</a>
+    </div>
+  </div>
+</article>
+
+<style>
+  .candidate-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-lg);
+  }
+
+  .candidate-photo-wrapper {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--color-border);
+    flex-shrink: 0;
+    background: var(--color-surface-alt);
+  }
+
+  .candidate-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .candidate-name {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-xs);
+  }
+
+  .candidate-party {
+    font-size: var(--text-sm);
+    color: var(--color-accent);
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+  }
+
+  .candidate-vp {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-sm);
+  }
+
+  .candidate-summary {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+  }
+
+  .candidate-links {
+    display: flex;
+    gap: var(--space-sm);
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .btn:hover {
+    text-decoration: none;
+  }
+
+  .btn-primary {
+    background: var(--color-accent);
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background: var(--color-accent-hover);
+    color: white;
+  }
+
+  .btn-secondary {
+    border: 1px solid var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  .btn-secondary:hover {
+    background: var(--color-accent-light);
+  }
+</style>

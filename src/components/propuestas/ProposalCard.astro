@@ -1,0 +1,91 @@
+---
+import SourceLink from '../common/SourceLink.astro';
+import CategoryBadge from '../common/CategoryBadge.astro';
+
+interface Props {
+  titulo: string;
+  tipo: string;
+  estado: string;
+  categoria: string;
+  legislatura: string;
+  descripcion: string;
+  coautores?: string[];
+  fuente: { texto: string; url: string };
+}
+
+const { titulo, tipo, estado, categoria, legislatura, descripcion, coautores, fuente } = Astro.props;
+
+const estadoClass = estado.replace(/\s+/g, '-');
+---
+
+<article class="proposal-card card">
+  <div class="proposal-header">
+    <div class="proposal-badges">
+      <span class={`badge badge--${estadoClass}`}>{estado}</span>
+      <CategoryBadge categoria={categoria} />
+    </div>
+    <span class="proposal-type">{tipo}</span>
+  </div>
+  <h3 class="proposal-title">{titulo}</h3>
+  <p class="proposal-description">{descripcion}</p>
+  <div class="proposal-meta">
+    <span class="proposal-legislature">Legislatura: {legislatura}</span>
+    {coautores && coautores.length > 0 && (
+      <span class="proposal-coauthors">Coautores: {coautores.join(', ')}</span>
+    )}
+  </div>
+  <div class="proposal-source">
+    <SourceLink fuente={fuente} />
+  </div>
+</article>
+
+<style>
+  .proposal-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .proposal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+  }
+
+  .proposal-badges {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+  }
+
+  .proposal-type {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    font-weight: 600;
+  }
+
+  .proposal-title {
+    font-size: var(--text-lg);
+    margin: 0;
+  }
+
+  .proposal-description {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .proposal-meta {
+    display: flex;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+
+  .proposal-source {
+    margin-top: var(--space-xs);
+  }
+</style>

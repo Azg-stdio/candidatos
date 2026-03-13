@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProposalCard from '../../components/propuestas/ProposalCard.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const propuestas = await getCollection('propuestas');
+  const candidatos = await getCollection('candidatos');
+
+  return propuestas.map((p) => {
+    const candidato = candidatos.find((c) => c.data.slug === p.data.candidatoSlug);
+    return {
+      params: { slug: p.data.candidatoSlug },
+      props: {
+        propuestas: p.data.propuestas,
+        nombre: candidato?.data.nombre ?? p.data.candidatoSlug,
+        slug: p.data.candidatoSlug,
+      },
+    };
+  });
+}
+
+const { propuestas, nombre, slug } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title={`Propuestas de ${nombre}`} description={`Proyectos de ley y propuestas legislativas de ${nombre}, candidato presidencial Colombia 2026.`}>
+  <header class="proposals-header">
+    <h1>Propuestas legislativas</h1>
+    <p class="proposals-candidate">{nombre}</p>
+    <a href={`${base}candidatos/${slug}/`} class="back-link">&larr; Volver al perfil</a>
+  </header>
+
+  <div class="proposals-grid">
+    {propuestas.map((p) => (
+      <ProposalCard
+        titulo={p.titulo}
+        tipo={p.tipo}
+        estado={p.estado}
+        categoria={p.categoria}
+        legislatura={p.legislatura}
+        descripcion={p.descripcion}
+        coautores={p.coautores}
+        fuente={p.fuente}
+      />
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .proposals-header {
+    text-align: center;
+    margin-bottom: var(--space-2xl);
+  }
+
+  .proposals-candidate {
+    font-size: var(--text-xl);
+    color: var(--color-accent);
+    font-weight: 600;
+    margin-bottom: var(--space-md);
+  }
+
+  .back-link {
+    font-size: var(--text-sm);
+  }
+
+  .proposals-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+  }
+</style>

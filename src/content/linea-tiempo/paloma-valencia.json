@@ -1,0 +1,54 @@
+{
+  "candidatoSlug": "paloma-valencia",
+  "eventos": [
+    {
+      "fecha": "1977-05-05",
+      "tipo": "personal",
+      "titulo": "Nacimiento",
+      "descripcion": "Nace en Popayán, Cauca, Colombia.",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/paloma-valencia-laserna/10488/" }
+    },
+    {
+      "fecha": "2014-03-09",
+      "tipo": "politico",
+      "titulo": "Elegida Senadora",
+      "descripcion": "Es elegida Senadora de la República por el Centro Democrático en las elecciones legislativas de 2014.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    },
+    {
+      "fecha": "2018-03-11",
+      "tipo": "politico",
+      "titulo": "Reelegida Senadora",
+      "descripcion": "Es reelegida como Senadora de la República por el Centro Democrático para el periodo 2018-2022.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    },
+    {
+      "fecha": "2020-06-01",
+      "tipo": "legislativo",
+      "titulo": "Cadena perpetua para violadores de niños",
+      "descripcion": "Impulsa exitosamente el acto legislativo que permite la cadena perpetua revisable para violadores y asesinos de menores.",
+      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+    },
+    {
+      "fecha": "2022-03-13",
+      "tipo": "politico",
+      "titulo": "Tercera elección al Senado",
+      "descripcion": "Es elegida por tercera vez como Senadora para el periodo 2022-2026.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    },
+    {
+      "fecha": "2025-09-01",
+      "tipo": "politico",
+      "titulo": "Anuncia candidatura presidencial",
+      "descripcion": "Anuncia oficialmente su precandidatura a la Presidencia de la República por el Centro Democrático.",
+      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+    },
+    {
+      "fecha": "2026-03-08",
+      "tipo": "politico",
+      "titulo": "Gana la Gran Consulta por Colombia",
+      "descripcion": "Obtiene más de 2,2 millones de votos en la Gran Consulta por Colombia, superando a otros precandidatos de la coalición de centro-derecha.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    }
+  ]
+}

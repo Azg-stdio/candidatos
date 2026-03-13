@@ -1,0 +1,50 @@
+{
+  "candidatoSlug": "ivan-cepeda",
+  "propuestas": [
+    {
+      "titulo": "Prohibición del uso de asbesto",
+      "tipo": "Proyecto de Ley",
+      "estado": "aprobado",
+      "categoria": "salud",
+      "legislatura": "2014-2018",
+      "descripcion": "Ley Ana Cecilia Niño que prohíbe el uso del asbesto en Colombia para proteger la salud pública. Aprobada como Ley 1968 de 2019.",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+    },
+    {
+      "titulo": "Ley de víctimas de crímenes de Estado",
+      "tipo": "Proyecto de Ley",
+      "estado": "archivado",
+      "categoria": "paz",
+      "legislatura": "2010-2014",
+      "descripcion": "Proyecto para el reconocimiento y reparación de víctimas de crímenes cometidos por agentes del Estado.",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+    },
+    {
+      "titulo": "Reforma agraria integral",
+      "tipo": "Proyecto de Ley",
+      "estado": "en tramite",
+      "categoria": "tierras",
+      "legislatura": "2022-2026",
+      "descripcion": "Redistribución de tierras improductivas, formalización de la propiedad rural y apoyo a la economía campesina.",
+      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+    },
+    {
+      "titulo": "Derecho humano al agua",
+      "tipo": "Proyecto de Acto Legislativo",
+      "estado": "en tramite",
+      "categoria": "medioAmbiente",
+      "legislatura": "2022-2026",
+      "descripcion": "Consagración constitucional del agua como derecho fundamental y bien común, con gestión pública prioritaria.",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+    },
+    {
+      "titulo": "Reducción salarial de altos funcionarios",
+      "tipo": "Proyecto de Ley",
+      "estado": "archivado",
+      "categoria": "gobernanza",
+      "legislatura": "2018-2022",
+      "descripcion": "Establecimiento de un tope salarial para congresistas, magistrados y altos funcionarios del Estado.",
+      "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" }
+    }
+  ]
+}

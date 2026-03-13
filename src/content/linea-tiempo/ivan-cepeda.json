@@ -1,0 +1,68 @@
+{
+  "candidatoSlug": "ivan-cepeda",
+  "eventos": [
+    {
+      "fecha": "1962-02-01",
+      "tipo": "personal",
+      "titulo": "Nacimiento",
+      "descripcion": "Nace en Bogotá, Colombia. Su padre, Manuel Cepeda Vargas, fue senador de la Unión Patriótica asesinado en 1994.",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/ivan-cepeda-castro/8808/" }
+    },
+    {
+      "fecha": "1994-08-09",
+      "tipo": "personal",
+      "titulo": "Asesinato de su padre",
+      "descripcion": "Su padre, el senador Manuel Cepeda Vargas de la Unión Patriótica, es asesinado. Este evento marca profundamente su vida y activismo por los derechos humanos.",
+      "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" }
+    },
+    {
+      "fecha": "2010-03-14",
+      "tipo": "politico",
+      "titulo": "Elegido Representante a la Cámara",
+      "descripcion": "Es elegido Representante a la Cámara por Bogotá, representando al Polo Democrático Alternativo.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    },
+    {
+      "fecha": "2014-03-09",
+      "tipo": "politico",
+      "titulo": "Elegido Senador",
+      "descripcion": "Es elegido Senador de la República por el Polo Democrático Alternativo.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    },
+    {
+      "fecha": "2016-11-24",
+      "tipo": "politico",
+      "titulo": "Acuerdo de Paz",
+      "descripcion": "Participa activamente en el proceso de paz con las FARC como defensor del acuerdo en el Congreso.",
+      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+    },
+    {
+      "fecha": "2018-03-11",
+      "tipo": "politico",
+      "titulo": "Reelegido Senador",
+      "descripcion": "Es reelegido como Senador de la República para el periodo 2018-2022.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    },
+    {
+      "fecha": "2019-07-01",
+      "tipo": "legislativo",
+      "titulo": "Ley Ana Cecilia Niño (Prohibición del asbesto)",
+      "descripcion": "Se aprueba la Ley 1968 de 2019 que prohíbe el uso del asbesto en Colombia, proyecto impulsado por Cepeda.",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+    },
+    {
+      "fecha": "2022-03-13",
+      "tipo": "politico",
+      "titulo": "Tercera elección al Senado",
+      "descripcion": "Es elegido Senador por tercera vez, ahora como parte del Pacto Histórico.",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    },
+    {
+      "fecha": "2026-02-01",
+      "tipo": "politico",
+      "titulo": "Gana consulta del Pacto Histórico",
+      "descripcion": "Gana la consulta interna del Pacto Histórico como candidato presidencial, con Aída Quilcué como fórmula vicepresidencial.",
+      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+    }
+  ]
+}

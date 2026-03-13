@@ -1,0 +1,25 @@
+---
+import { CATEGORIAS_MAP } from '../../lib/categorias';
+
+interface Props {
+  categoria: string;
+}
+
+const { categoria } = Astro.props;
+const cat = CATEGORIAS_MAP[categoria];
+const label = cat?.label ?? categoria;
+---
+
+<span class="category-badge">{label}</span>
+
+<style>
+  .category-badge {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--color-accent-light);
+    color: var(--color-accent);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-xs);
+    font-weight: 600;
+  }
+</style>

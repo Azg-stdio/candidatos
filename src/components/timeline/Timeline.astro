@@ -1,0 +1,43 @@
+---
+import TimelineEvent from './TimelineEvent.astro';
+import '../../styles/timeline.css';
+
+interface Evento {
+  fecha: string;
+  tipo: 'personal' | 'politico' | 'legislativo';
+  titulo: string;
+  descripcion: string;
+  fuente: { texto: string; url: string };
+}
+
+interface Props {
+  eventos: Evento[];
+}
+
+const { eventos } = Astro.props;
+const eventosOrdenados = [...eventos].sort((a, b) => new Date(a.fecha).getTime() - new Date(b.fecha).getTime());
+---
+
+<div class="timeline-legend">
+  <div class="timeline-legend-item">
+    <span class="timeline-legend-dot" style="background: #3b82f6;"></span> Personal
+  </div>
+  <div class="timeline-legend-item">
+    <span class="timeline-legend-dot" style="background: #0d9488;"></span> Político
+  </div>
+  <div class="timeline-legend-item">
+    <span class="timeline-legend-dot" style="background: #8b5cf6;"></span> Legislativo
+  </div>
+</div>
+
+<div class="timeline">
+  {eventosOrdenados.map((evento) => (
+    <TimelineEvent
+      fecha={evento.fecha}
+      tipo={evento.tipo}
+      titulo={evento.titulo}
+      descripcion={evento.descripcion}
+      fuente={evento.fuente}
+    />
+  ))}
+</div>

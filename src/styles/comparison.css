@@ -1,0 +1,123 @@
+/* Comparison page styles */
+.comparison-header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.comparison-header p {
+  color: var(--color-text-secondary);
+  font-size: var(--text-lg);
+  max-width: 600px;
+  margin: var(--space-md) auto 0;
+}
+
+/* Category filter */
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-2xl);
+  padding: var(--space-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.category-filter button {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: var(--font-sans);
+}
+
+.category-filter button:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.category-filter button.active {
+  background: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+}
+
+/* Comparison table */
+.comparison-category {
+  margin-bottom: var(--space-2xl);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.comparison-category-header {
+  background: var(--color-surface-alt);
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.comparison-category-header h3 {
+  margin: 0;
+  color: var(--color-accent);
+}
+
+.comparison-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .comparison-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.comparison-column {
+  padding: var(--space-lg);
+}
+
+@media (min-width: 768px) {
+  .comparison-column:first-child {
+    border-right: 1px solid var(--color-border);
+  }
+}
+
+@media (max-width: 767px) {
+  .comparison-column:first-child {
+    border-bottom: 1px solid var(--color-border);
+  }
+}
+
+.comparison-column-name {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-sm);
+}
+
+.comparison-column-summary {
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+  color: var(--color-text);
+}
+
+.comparison-detail {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.comparison-detail::before {
+  content: '•';
+  color: var(--color-accent);
+  font-weight: bold;
+  flex-shrink: 0;
+}

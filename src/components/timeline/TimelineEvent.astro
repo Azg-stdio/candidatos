@@ -1,0 +1,29 @@
+---
+import SourceLink from '../common/SourceLink.astro';
+
+interface Props {
+  fecha: string;
+  tipo: 'personal' | 'politico' | 'legislativo';
+  titulo: string;
+  descripcion: string;
+  fuente: { texto: string; url: string };
+}
+
+const { fecha, tipo, titulo, descripcion, fuente } = Astro.props;
+const tipoLabels: Record<string, string> = {
+  personal: 'Personal',
+  politico: 'Político',
+  legislativo: 'Legislativo',
+};
+---
+
+<div class="timeline-event">
+  <div class={`timeline-dot timeline-dot--${tipo}`}></div>
+  <div class="timeline-content">
+    <span class={`timeline-type-badge timeline-type-badge--${tipo}`}>{tipoLabels[tipo]}</span>
+    <p class="timeline-date">{fecha}</p>
+    <h4 class="timeline-title">{titulo}</h4>
+    <p class="timeline-description">{descripcion}</p>
+    <SourceLink fuente={fuente} />
+  </div>
+</div>

@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CandidateHeader from '../../components/candidato/CandidateHeader.astro';
+import Timeline from '../../components/timeline/Timeline.astro';
+import SourceLink from '../../components/common/SourceLink.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const candidatos = await getCollection('candidatos');
+  const timelines = await getCollection('linea-tiempo');
+
+  return candidatos.map((c) => {
+    const timeline = timelines.find((t) => t.data.candidatoSlug === c.data.slug);
+    return {
+      params: { slug: c.data.slug },
+      props: { candidato: c.data, eventos: timeline?.data.eventos ?? [] },
+    };
+  });
+}
+
+const { candidato, eventos } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title={candidato.nombre} description={candidato.resumen}>
+  <CandidateHeader
+    nombre={candidato.nombre}
+    partido={candidato.partido}
+    coalicion={candidato.coalicion}
+    formulaVicepresidencial={candidato.formulaVicepresidencial}
+    foto={candidato.foto}
+    fechaNacimiento={candidato.fechaNacimiento}
+    lugarNacimiento={candidato.lugarNacimiento}
+    redesSociales={candidato.redesSociales}
+  />
+
+  <!-- Educación -->
+  <section class="profile-section">
+    <h2 class="section-title">Educación</h2>
+    <ul class="info-list">
+      {candidato.educacion.map((edu) => (
+        <li>
+          <strong>{edu.titulo}</strong> — {edu.institucion}
+          <SourceLink fuente={edu.fuente} />
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- Cargos -->
+  <section class="profile-section">
+    <h2 class="section-title">Cargos públicos</h2>
+    <ul class="info-list">
+      {candidato.cargos.map((cargo) => (
+        <li>
+          <strong>{cargo.cargo}</strong> — {cargo.entidad} ({cargo.periodo})
+          <SourceLink fuente={cargo.fuente} />
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- Propuestas link -->
+  <section class="profile-section">
+    <a href={`${base}propuestas/${candidato.slug}/`} class="proposals-link card">
+      Ver propuestas legislativas de {candidato.nombre} &rarr;
+    </a>
+  </section>
+
+  <!-- Timeline -->
+  {eventos.length > 0 && (
+    <section class="profile-section">
+      <h2 class="section-title">Línea de tiempo</h2>
+      <Timeline eventos={eventos} />
+    </section>
+  )}
+
+  <p class="last-updated">Última actualización: {candidato.ultimaActualizacion}</p>
+</BaseLayout>
+
+<style>
+  .profile-section {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .info-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .info-list li {
+    padding: var(--space-sm) 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--text-sm);
+    line-height: 1.6;
+  }
+
+  .info-list li:last-child {
+    border-bottom: none;
+  }
+
+  .proposals-link {
+    display: block;
+    text-align: center;
+    font-weight: 700;
+    font-size: var(--text-lg);
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+
+  .proposals-link:hover {
+    text-decoration: none;
+    background: var(--color-accent-light);
+  }
+
+  .last-updated {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    text-align: center;
+    margin-top: var(--space-2xl);
+  }
+</style>

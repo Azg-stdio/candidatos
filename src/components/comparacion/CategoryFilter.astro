@@ -1,0 +1,34 @@
+---
+import { CATEGORIAS } from '../../lib/categorias';
+---
+
+<div class="category-filter" role="toolbar" aria-label="Filtrar por categoría">
+  <button class="active" data-filter="all">Todas</button>
+  {CATEGORIAS.map((cat) => (
+    <button data-filter={cat.clave}>{cat.label}</button>
+  ))}
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const buttons = document.querySelectorAll<HTMLButtonElement>('.category-filter button');
+    const categories = document.querySelectorAll<HTMLElement>('.comparison-category');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        categories.forEach((cat) => {
+          if (filter === 'all' || cat.dataset.category === filter) {
+            cat.style.display = '';
+          } else {
+            cat.style.display = 'none';
+          }
+        });
+      });
+    });
+  });
+</script>

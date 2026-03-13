@@ -1,0 +1,44 @@
+---
+import PolicyCard from './PolicyCard.astro';
+import { CATEGORIAS } from '../../lib/categorias';
+import '../../styles/comparison.css';
+
+interface Posicion {
+  resumen: string;
+  detalles: { punto: string; fuente: { texto: string; url: string } }[];
+  fuente: { texto: string; url: string };
+}
+
+interface Candidato {
+  nombre: string;
+  posiciones: Record<string, Posicion>;
+}
+
+interface Props {
+  candidatos: Candidato[];
+}
+
+const { candidatos } = Astro.props;
+---
+
+{CATEGORIAS.map((cat) => (
+  <section class="comparison-category" data-category={cat.clave}>
+    <div class="comparison-category-header">
+      <h3>{cat.label}</h3>
+      <p style="font-size: var(--text-sm); color: var(--color-text-secondary); margin: 0;">{cat.descripcion}</p>
+    </div>
+    <div class="comparison-columns">
+      {candidatos.map((candidato) => {
+        const posicion = candidato.posiciones[cat.clave];
+        return posicion ? (
+          <PolicyCard nombre={candidato.nombre} posicion={posicion} />
+        ) : (
+          <div class="comparison-column">
+            <p class="comparison-column-name">{candidato.nombre}</p>
+            <p style="color: var(--color-text-muted); font-style: italic;">Sin posición registrada en esta categoría.</p>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+))}

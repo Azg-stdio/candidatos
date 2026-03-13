@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ComparisonTable from '../components/comparacion/ComparisonTable.astro';
+import CategoryFilter from '../components/comparacion/CategoryFilter.astro';
+import { getCollection } from 'astro:content';
+
+const candidatosData = await getCollection('candidatos');
+const candidatos = candidatosData.map((c) => ({
+  nombre: c.data.nombre,
+  posiciones: c.data.posiciones,
+}));
+---
+
+<BaseLayout title="Comparar candidatos" description="Comparación lado a lado de las posiciones de los candidatos presidenciales de Colombia 2026 en economía, seguridad, salud, educación y más.">
+  <div class="comparison-header">
+    <h1>Comparar candidatos</h1>
+    <p>Posiciones lado a lado por categoría. Cada dato incluye su fuente verificable.</p>
+  </div>
+
+  <CategoryFilter />
+  <ComparisonTable candidatos={candidatos} />
+</BaseLayout>

@@ -1,0 +1,145 @@
+---
+import SourceLink from '../common/SourceLink.astro';
+
+interface Props {
+  nombre: string;
+  partido: string;
+  coalicion?: string;
+  formulaVicepresidencial?: string;
+  foto: string;
+  fechaNacimiento: string;
+  lugarNacimiento: string;
+  redesSociales?: {
+    twitter?: string;
+    instagram?: string;
+    facebook?: string;
+    sitioWeb?: string;
+  };
+}
+
+const { nombre, partido, coalicion, formulaVicepresidencial, foto, fechaNacimiento, lugarNacimiento, redesSociales } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+function calcularEdad(fecha: string): number {
+  const hoy = new Date();
+  const nacimiento = new Date(fecha);
+  let edad = hoy.getFullYear() - nacimiento.getFullYear();
+  const m = hoy.getMonth() - nacimiento.getMonth();
+  if (m < 0 || (m === 0 && hoy.getDate() < nacimiento.getDate())) edad--;
+  return edad;
+}
+---
+
+<header class="candidate-header">
+  <div class="candidate-header-photo">
+    <img src={`${base}${foto.startsWith('/') ? foto.slice(1) : foto}`} alt={`Foto de ${nombre}`} loading="eager" />
+  </div>
+  <div class="candidate-header-info">
+    <h1>{nombre}</h1>
+    <p class="candidate-header-party">{partido}{coalicion && coalicion !== partido ? ` · ${coalicion}` : ''}</p>
+    {formulaVicepresidencial && (
+      <p class="candidate-header-vp">Fórmula vicepresidencial: <strong>{formulaVicepresidencial}</strong></p>
+    )}
+    <ul class="candidate-header-details">
+      <li><strong>Nacimiento:</strong> {lugarNacimiento} ({calcularEdad(fechaNacimiento)} años)</li>
+    </ul>
+    {redesSociales && (
+      <div class="candidate-social">
+        {redesSociales.sitioWeb && <a href={redesSociales.sitioWeb} target="_blank" rel="noopener noreferrer">Sitio web</a>}
+        {redesSociales.twitter && <a href={redesSociales.twitter} target="_blank" rel="noopener noreferrer">Twitter/X</a>}
+        {redesSociales.instagram && <a href={redesSociales.instagram} target="_blank" rel="noopener noreferrer">Instagram</a>}
+        {redesSociales.facebook && <a href={redesSociales.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>}
+      </div>
+    )}
+  </div>
+</header>
+
+<style>
+  .candidate-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-xl);
+    margin-bottom: var(--space-2xl);
+    padding: var(--space-xl);
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .candidate-header {
+      flex-direction: row;
+      text-align: left;
+    }
+  }
+
+  .candidate-header-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--color-border);
+    flex-shrink: 0;
+    background: var(--color-surface-alt);
+  }
+
+  .candidate-header-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .candidate-header-info h1 {
+    margin-bottom: var(--space-xs);
+  }
+
+  .candidate-header-party {
+    color: var(--color-accent);
+    font-weight: 600;
+    font-size: var(--text-lg);
+    margin-bottom: var(--space-sm);
+  }
+
+  .candidate-header-vp {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-sm);
+  }
+
+  .candidate-header-details {
+    list-style: none;
+    padding: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+  }
+
+  .candidate-social {
+    display: flex;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  @media (min-width: 768px) {
+    .candidate-social {
+      justify-content: flex-start;
+    }
+  }
+
+  .candidate-social a {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    padding: var(--space-xs) var(--space-sm);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+  }
+
+  .candidate-social a:hover {
+    border-color: var(--color-accent);
+    text-decoration: none;
+  }
+</style>

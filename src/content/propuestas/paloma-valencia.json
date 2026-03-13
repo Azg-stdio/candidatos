@@ -1,0 +1,42 @@
+{
+  "candidatoSlug": "paloma-valencia",
+  "propuestas": [
+    {
+      "titulo": "Reducción del número de congresistas",
+      "tipo": "Proyecto de Acto Legislativo",
+      "estado": "archivado",
+      "categoria": "gobernanza",
+      "legislatura": "2018-2022",
+      "descripcion": "Proyecto para reducir el tamaño del Congreso de la República, eliminando curules para hacer más eficiente el legislativo.",
+      "coautores": ["Centro Democrático"],
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+    },
+    {
+      "titulo": "Cadena perpetua para violadores de niños",
+      "tipo": "Proyecto de Acto Legislativo",
+      "estado": "aprobado",
+      "categoria": "seguridad",
+      "legislatura": "2018-2022",
+      "descripcion": "Acto legislativo que permite la cadena perpetua revisable para violadores y asesinos de menores de edad.",
+      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+    },
+    {
+      "titulo": "Reforma al SENA",
+      "tipo": "Proyecto de Ley",
+      "estado": "en tramite",
+      "categoria": "educacion",
+      "legislatura": "2022-2026",
+      "descripcion": "Modernización del Servicio Nacional de Aprendizaje para articular la formación técnica con las necesidades del sector productivo.",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+    },
+    {
+      "titulo": "Ley de seguridad ciudadana",
+      "tipo": "Proyecto de Ley",
+      "estado": "en tramite",
+      "categoria": "seguridad",
+      "legislatura": "2022-2026",
+      "descripcion": "Endurecimiento de penas para delitos de alto impacto y fortalecimiento de la capacidad operativa de la Policía Nacional.",
+      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+    }
+  ]
+}

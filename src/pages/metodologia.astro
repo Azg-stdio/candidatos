@@ -1,0 +1,144 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Metodología" description="Cómo se recopilan y verifican los datos de los candidatos presidenciales en este sitio.">
+  <article class="methodology">
+    <h1>Metodología y fuentes</h1>
+
+    <section class="method-section">
+      <h2>Objetivo del sitio</h2>
+      <p>
+        Este sitio tiene como objetivo presentar información <strong>neutral, verificable y comparativa</strong>
+        sobre los candidatos a la Presidencia de Colombia para las elecciones de 2026.
+        No está afiliado a ningún partido político, candidato ni campaña.
+      </p>
+    </section>
+
+    <section class="method-section">
+      <h2>Principio fundamental</h2>
+      <p>
+        <strong>Toda afirmación tiene una fuente.</strong> Cada dato presentado en el sitio incluye
+        un enlace a la fuente original de donde se obtuvo la información. Los usuarios pueden
+        verificar directamente cada punto haciendo clic en el enlace <em>[fuente]</em>.
+      </p>
+    </section>
+
+    <section class="method-section">
+      <h2>Fuentes confiables</h2>
+      <p>Se priorizan las siguientes fuentes de información:</p>
+      <ul>
+        <li>
+          <strong><a href="https://congresovisible.uniandes.edu.co/" target="_blank" rel="noopener noreferrer">Congreso Visible</a></strong>
+          (Universidad de los Andes) — Perfiles de congresistas, proyectos de ley, votaciones y actividad legislativa.
+        </li>
+        <li>
+          <strong><a href="https://www.senado.gov.co/" target="_blank" rel="noopener noreferrer">Senado de Colombia</a></strong>
+          — Proyectos de ley oficiales, actas y gacetas del Congreso.
+        </li>
+        <li>
+          <strong><a href="https://www.registraduria.gov.co/" target="_blank" rel="noopener noreferrer">Registraduría Nacional</a></strong>
+          — Resultados electorales oficiales y datos de consultas.
+        </li>
+        <li>
+          <strong>Sitios oficiales de campaña</strong> — Plataformas y propuestas publicadas por los candidatos.
+        </li>
+        <li>
+          <strong>Medios de comunicación reconocidos</strong> — El Tiempo, El Espectador, La Silla Vacía,
+          Infobae Colombia, CNN en Español, entre otros.
+        </li>
+      </ul>
+    </section>
+
+    <section class="method-section">
+      <h2>Fuentes NO utilizadas</h2>
+      <ul>
+        <li>Redes sociales como fuente primaria (se usan solo como referencia complementaria)</li>
+        <li>Blogs personales sin verificación editorial</li>
+        <li>Medios sin trayectoria periodística verificable</li>
+        <li>Cadenas de WhatsApp o contenido viral sin fuente</li>
+      </ul>
+    </section>
+
+    <section class="method-section">
+      <h2>Proceso de recopilación</h2>
+      <ol>
+        <li>Se identifican las posiciones públicas del candidato a través de sus intervenciones en el Congreso, entrevistas y programa de campaña.</li>
+        <li>Se contrastan con al menos una fuente verificable.</li>
+        <li>Se redacta un resumen neutral sin adjetivos valorativos.</li>
+        <li>Se incluye el enlace directo a la fuente.</li>
+        <li>Se revisa periódicamente para mantener la información actualizada.</li>
+      </ol>
+    </section>
+
+    <section class="method-section">
+      <h2>Categorías de comparación</h2>
+      <p>Las posiciones de los candidatos se organizan en las siguientes categorías temáticas:</p>
+      <ul>
+        <li><strong>Economía</strong> — Política económica, empleo y desarrollo</li>
+        <li><strong>Seguridad</strong> — Seguridad nacional y orden público</li>
+        <li><strong>Salud</strong> — Sistema de salud y bienestar</li>
+        <li><strong>Educación</strong> — Educación pública y formación</li>
+        <li><strong>Medio Ambiente</strong> — Política ambiental y recursos naturales</li>
+        <li><strong>Paz y Reconciliación</strong> — Proceso de paz y justicia transicional</li>
+        <li><strong>Gobernanza</strong> — Reforma del Estado y transparencia</li>
+        <li><strong>Reforma Agraria</strong> — Distribución de tierras y desarrollo rural</li>
+      </ul>
+    </section>
+
+    <section class="method-section">
+      <h2>Cómo agregar un candidato</h2>
+      <p>
+        El sitio está diseñado para ser escalable. Agregar un nuevo candidato requiere únicamente
+        crear tres archivos JSON (perfil, propuestas y línea de tiempo) y una foto.
+        No se requieren cambios en el código.
+      </p>
+    </section>
+
+    <section class="method-section">
+      <h2>Reportar errores</h2>
+      <p>
+        Si encuentras un dato incorrecto o una fuente desactualizada, por favor abre un
+        <em>issue</em> en el repositorio de GitHub del proyecto con la corrección sugerida
+        y la fuente que la respalde.
+      </p>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .methodology {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .methodology h1 {
+    margin-bottom: var(--space-2xl);
+    text-align: center;
+  }
+
+  .method-section {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .method-section h2 {
+    margin-bottom: var(--space-md);
+    padding-bottom: var(--space-sm);
+    border-bottom: 2px solid var(--color-accent);
+  }
+
+  .method-section p {
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+  }
+
+  .method-section ul,
+  .method-section ol {
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+  }
+
+  .method-section li {
+    margin-bottom: var(--space-sm);
+  }
+</style>

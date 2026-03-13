@@ -1,0 +1,113 @@
+{
+  "nombre": "Paloma Valencia Laserna",
+  "slug": "paloma-valencia",
+  "fechaNacimiento": "1977-05-05",
+  "lugarNacimiento": "Popayán, Cauca",
+  "partido": "Centro Democrático",
+  "coalicion": "Gran Consulta por Colombia",
+  "formulaVicepresidencial": "Juan Daniel Oviedo",
+  "foto": "/candidatos/paloma-valencia.svg",
+  "resumen": "Senadora de la República desde 2014 por el Centro Democrático. Ganó la Gran Consulta por Colombia el 8 de marzo de 2026 con más de 2,2 millones de votos. Abogada y escritora, ha centrado su agenda legislativa en temas de seguridad, economía y reforma del Estado.",
+  "educacion": [
+    {
+      "titulo": "Abogada",
+      "institucion": "Pontificia Universidad Javeriana",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/paloma-valencia-laserna/10488/" }
+    },
+    {
+      "titulo": "Maestría en Escritura Creativa",
+      "institucion": "Universidad Nacional de Colombia",
+      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/paloma-valencia-laserna/10488/" }
+    }
+  ],
+  "cargos": [
+    {
+      "cargo": "Senadora de la República",
+      "periodo": "2014 - presente",
+      "entidad": "Senado de Colombia",
+      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+    },
+    {
+      "cargo": "Candidata presidencial",
+      "periodo": "2026",
+      "entidad": "Gran Consulta por Colombia",
+      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+    }
+  ],
+  "posiciones": {
+    "economia": {
+      "resumen": "Promueve incentivos a la empresa privada, formalización laboral y reducción de impuestos para generar empleo.",
+      "detalles": [
+        { "punto": "Reducción de impuestos para pequeñas y medianas empresas", "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" } },
+        { "punto": "Formalización laboral como prioridad económica", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } },
+        { "punto": "Impulso a la economía naranja y emprendimiento", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+      ],
+      "fuente": { "texto": "Sitio oficial de campaña", "url": "https://palomavalencia.com/" }
+    },
+    "seguridad": {
+      "resumen": "Estrategia de seguridad '4R': Retomar, Recuperar, Reconstruir, Reconciliar. Mano firme contra el crimen organizado.",
+      "detalles": [
+        { "punto": "Fortalecimiento de las Fuerzas Armadas y la Policía Nacional", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
+        { "punto": "Combate frontal al narcotráfico y minería ilegal", "fuente": { "texto": "Infobae Colombia", "url": "https://www.infobae.com/colombia/" } },
+        { "punto": "Rechazo a negociaciones con grupos armados sin condiciones", "fuente": { "texto": "CNN en Español", "url": "https://cnnespanol.cnn.com/" } }
+      ],
+      "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" }
+    },
+    "salud": {
+      "resumen": "Reforma al sistema de salud manteniendo la participación del sector privado, mejorando la cobertura y calidad.",
+      "detalles": [
+        { "punto": "Mantener el modelo de aseguramiento con mejoras en calidad", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
+        { "punto": "Mayor inversión en infraestructura hospitalaria rural", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } }
+      ],
+      "fuente": { "texto": "Debates senatoriales", "url": "https://www.senado.gov.co/" }
+    },
+    "educacion": {
+      "resumen": "Reforma del SENA, fortalecimiento de la educación técnica y tecnológica vinculada al sector productivo.",
+      "detalles": [
+        { "punto": "Modernización y reforma integral del SENA", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
+        { "punto": "Articulación entre educación superior y mercado laboral", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } }
+      ],
+      "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" }
+    },
+    "medioAmbiente": {
+      "resumen": "Equilibrio entre desarrollo económico y protección ambiental, con énfasis en desarrollo sostenible.",
+      "detalles": [
+        { "punto": "Regulación de la minería con estándares ambientales", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } },
+        { "punto": "Incentivos a energías renovables sin prohibir hidrocarburos", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } }
+      ],
+      "fuente": { "texto": "Debates en Senado", "url": "https://www.senado.gov.co/" }
+    },
+    "paz": {
+      "resumen": "Crítica al Acuerdo de Paz de 2016. Propone ajustes al sistema de justicia transicional y endurecimiento de condiciones.",
+      "detalles": [
+        { "punto": "Revisión de los acuerdos de paz con las FARC", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
+        { "punto": "Oposición a la 'paz total' del gobierno Petro", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } },
+        { "punto": "Exigencia de verdad y reparación efectiva a las víctimas", "fuente": { "texto": "CNN en Español", "url": "https://cnnespanol.cnn.com/" } }
+      ],
+      "fuente": { "texto": "Historial legislativo", "url": "https://congresovisible.uniandes.edu.co/" }
+    },
+    "gobernanza": {
+      "resumen": "Reducción del tamaño del Congreso y reforma política para mayor eficiencia del Estado.",
+      "detalles": [
+        { "punto": "Proyecto de ley para reducir el número de congresistas", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
+        { "punto": "Eliminación de privilegios y reducción de burocracia", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } }
+      ],
+      "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" }
+    },
+    "tierras": {
+      "resumen": "Enfoque en titulación de tierras y productividad agrícola, sin expropiación.",
+      "detalles": [
+        { "punto": "Formalización de la propiedad rural", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
+        { "punto": "Acceso a crédito y tecnología para campesinos", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+      ],
+      "fuente": { "texto": "Debates en Senado", "url": "https://www.senado.gov.co/" }
+    }
+  },
+  "redesSociales": {
+    "twitter": "https://x.com/PalomaValencia",
+    "instagram": "https://www.instagram.com/palomavalenciala/",
+    "facebook": "https://www.facebook.com/PalomaValenciaLaserna/",
+    "sitioWeb": "https://palomavalencia.com/"
+  },
+  "ultimaActualizacion": "2026-03-13"
+}

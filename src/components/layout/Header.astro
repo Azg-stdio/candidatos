@@ -1,0 +1,84 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href={base} class="header-logo">
+      Candidatos Colombia 2026
+    </a>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href={base}>Inicio</a></li>
+        <li><a href={`${base}comparar/`}>Comparar</a></li>
+        <li><a href={`${base}metodologia/`}>Metodología</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: var(--header-height);
+    display: flex;
+    align-items: center;
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+  }
+
+  .header-logo {
+    font-weight: 700;
+    font-size: var(--text-lg);
+    color: var(--color-text);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .header-logo:hover {
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+
+  .nav-list {
+    display: flex;
+    list-style: none;
+    gap: var(--space-lg);
+    padding: 0;
+    margin: 0;
+  }
+
+  .nav-list a {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    padding: var(--space-xs) 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+
+  .nav-list a:hover {
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    text-decoration: none;
+  }
+
+  @media (max-width: 480px) {
+    .nav-list {
+      gap: var(--space-md);
+    }
+    .nav-list a {
+      font-size: var(--text-xs);
+    }
+  }
+</style>

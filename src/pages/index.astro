@@ -1,17 +1,80 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CandidateCard from '../components/candidato/CandidateCard.astro';
+import { getCollection } from 'astro:content';
 
+const candidatos = await getCollection('candidatos');
+const base = import.meta.env.BASE_URL;
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="Candidatos Colombia 2026">
+  <section class="hero">
+    <h1>Elecciones Presidenciales Colombia 2026</h1>
+    <p class="hero-subtitle">
+      Compara de forma neutral las posiciones, trayectorias y propuestas legislativas
+      de los candidatos presidenciales. Toda la información incluye fuentes verificables.
+    </p>
+    <p class="hero-date">Elecciones: 31 de mayo de 2026</p>
+    <a href={`${base}comparar/`} class="hero-cta">Comparar candidatos</a>
+  </section>
+
+  <section>
+    <h2 class="section-title">Candidatos</h2>
+    <div class="grid-2">
+      {candidatos.map((c) => (
+        <CandidateCard
+          nombre={c.data.nombre}
+          slug={c.data.slug}
+          partido={c.data.partido}
+          coalicion={c.data.coalicion}
+          formulaVicepresidencial={c.data.formulaVicepresidencial}
+          foto={c.data.foto}
+          resumen={c.data.resumen}
+        />
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    text-align: center;
+    padding: var(--space-2xl) 0 var(--space-3xl);
+  }
+
+  .hero h1 {
+    margin-bottom: var(--space-md);
+  }
+
+  .hero-subtitle {
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+    max-width: 650px;
+    margin: 0 auto var(--space-md);
+  }
+
+  .hero-date {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    font-weight: 600;
+    margin-bottom: var(--space-lg);
+  }
+
+  .hero-cta {
+    display: inline-block;
+    padding: var(--space-sm) var(--space-xl);
+    background: var(--color-accent);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: var(--text-base);
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .hero-cta:hover {
+    background: var(--color-accent-hover);
+    color: white;
+    text-decoration: none;
+  }
+</style>
