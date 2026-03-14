@@ -1,23 +1,23 @@
 {
   "nombre": "Iván Cepeda Castro",
   "slug": "ivan-cepeda",
-  "fechaNacimiento": "1962-02-01",
+  "fechaNacimiento": "1962-10-24",
   "lugarNacimiento": "Bogotá, Colombia",
-  "partido": "Pacto Histórico",
+  "partido": "Polo Democrático Alternativo",
   "coalicion": "Pacto Histórico",
   "formulaVicepresidencial": "Aída Quilcué",
   "foto": "/candidatos/ivan-cepeda.svg",
-  "resumen": "Senador de la República y defensor de derechos humanos. Representante del Polo Democrático Alternativo dentro del Pacto Histórico. Ha sido una figura central en la defensa de las víctimas del conflicto armado y en la promoción de la paz negociada.",
+  "resumen": "Senador de la República y defensor de derechos humanos. Filósofo y especialista en derecho internacional humanitario. Ha sido una figura central en la defensa de las víctimas del conflicto armado, facilitador en procesos de paz y promotor de la paz negociada.",
   "educacion": [
     {
-      "titulo": "Comunicador Social y Periodista",
-      "institucion": "Universidad INCCA de Colombia",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/ivan-cepeda-castro/8808/" }
+      "titulo": "Filósofo",
+      "institucion": "Universidad San Clemente de Ohrid, Sofía, Bulgaria",
+      "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" }
     },
     {
-      "titulo": "Maestría en Estudios Políticos",
-      "institucion": "Universidad Nacional de Colombia",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/ivan-cepeda-castro/8808/" }
+      "titulo": "Maestría en Derecho Internacional Humanitario",
+      "institucion": "Universidad Católica de Lyon, Francia",
+      "fuente": { "texto": "La Silla Vacía - Quién es Iván Cepeda", "url": "https://www.lasillavacia.com/quien-es-quien/ivan-cepeda/" }
     }
   ],
   "cargos": [
@@ -25,90 +25,90 @@
       "cargo": "Representante a la Cámara",
       "periodo": "2010 - 2014",
       "entidad": "Cámara de Representantes de Colombia",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/ivan-cepeda-castro/8808/" }
+      "fuente": { "texto": "Congreso Visible - Perfil Iván Cepeda", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/ivan-cepeda-castro/2395/" }
     },
     {
       "cargo": "Senador de la República",
       "periodo": "2014 - presente",
       "entidad": "Senado de Colombia",
-      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+      "fuente": { "texto": "Senado de Colombia - Perfil Iván Cepeda", "url": "https://www.senado.gov.co/index.php/component/sppagebuilder/?view=page&id=1858" }
     },
     {
       "cargo": "Candidato presidencial",
       "periodo": "2026",
       "entidad": "Pacto Histórico",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "fuente": { "texto": "CNN en Español - Cepeda gana consulta Pacto Histórico", "url": "https://cnnespanol.cnn.com/2025/10/26/colombia/ivan-cepeda-candidato-presidencial-pacto-historico-efe" }
     }
   ],
   "posiciones": {
     "economia": {
-      "resumen": "Reducción de la desigualdad mediante reforma tributaria progresiva, fortalecimiento del sector público y protección del empleo formal.",
+      "resumen": "Propone un 'capitalismo productivo' con redistribución de riqueza, fortalecimiento de la economía popular y reforma tributaria progresiva.",
       "detalles": [
-        { "punto": "Reforma tributaria progresiva que grave más a los más ricos", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Fortalecimiento de empresas estatales estratégicas", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } },
-        { "punto": "Programas de empleo público y economía popular", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } }
+        { "punto": "Capitalismo productivo: redistribución de riqueza sin atacar al sector productivo", "fuente": { "texto": "Valora Analitik - Propuestas económicas Cepeda", "url": "https://www.valoraanalitik.com/ivan-cepeda-destapa-propuestas-economicas/" } },
+        { "punto": "Contratación pública orientada a comunidades y economía popular", "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda y qué propone", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" } },
+        { "punto": "Prohibición del fracking como política de Estado", "fuente": { "texto": "Valora Analitik - Propuestas económicas Cepeda", "url": "https://www.valoraanalitik.com/ivan-cepeda-destapa-propuestas-economicas/" } }
       ],
-      "fuente": { "texto": "Programa del Pacto Histórico", "url": "https://ivancepedacastro.com/" }
+      "fuente": { "texto": "Valora Analitik - Cepeda destapa propuestas económicas", "url": "https://www.valoraanalitik.com/ivan-cepeda-destapa-propuestas-economicas/" }
     },
     "seguridad": {
       "resumen": "Continuidad de la política de 'paz total', diálogo con grupos armados y enfoque en seguridad humana.",
       "detalles": [
-        { "punto": "Continuidad de negociaciones con ELN y otros grupos", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } },
-        { "punto": "Seguridad humana: atender causas sociales de la violencia", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Reforma a la doctrina de seguridad de las Fuerzas Armadas", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+        { "punto": "Continuidad de negociaciones con ELN y consolidación de la paz total", "fuente": { "texto": "Segurilatam - Propuestas seguridad candidatos 2026", "url": "https://www.segurilatam.com/actualidad/elecciones-presidenciales-colombia-2026-propuestas-de-seguridad-de-los-candidatos_20260311.html" } },
+        { "punto": "Seguridad humana: proteger comunidades y fortalecer instituciones civiles", "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda y qué propone", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" } },
+        { "punto": "Transformación de territorios y sustitución de economías ilícitas por productivas", "fuente": { "texto": "La Silla Vacía - 16 años de Cepeda en el Congreso", "url": "https://www.lasillavacia.com/silla-nacional/los-16-anos-de-ivan-cepeda-en-el-congreso-uribe-acuerdo-farc-y-paz-total/" } }
       ],
-      "fuente": { "texto": "Intervenciones en Senado", "url": "https://www.senado.gov.co/" }
+      "fuente": { "texto": "Segurilatam - Propuestas seguridad elecciones 2026", "url": "https://www.segurilatam.com/actualidad/elecciones-presidenciales-colombia-2026-propuestas-de-seguridad-de-los-candidatos_20260311.html" }
     },
     "salud": {
       "resumen": "Fortalecimiento del sistema público de salud, regulación de precios de medicamentos y cobertura universal.",
       "detalles": [
-        { "punto": "Sistema de salud con mayor participación estatal", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
-        { "punto": "Regulación de precios de medicamentos", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } }
+        { "punto": "Sistema de salud con mayor participación estatal y cobertura universal", "fuente": { "texto": "Cambio Colombia - Propuestas candidatos 2026", "url": "https://cambiocolombia.com/poder/articulo/2026/1/propuestas-candidatos-presidenciales-elecciones-2026-seguridad-economia-salud/" } },
+        { "punto": "Regulación de precios de medicamentos para garantizar acceso", "fuente": { "texto": "Cambio Colombia - Propuestas candidatos 2026", "url": "https://cambiocolombia.com/poder/articulo/2026/1/propuestas-candidatos-presidenciales-elecciones-2026-seguridad-economia-salud/" } }
       ],
-      "fuente": { "texto": "Historial legislativo", "url": "https://congresovisible.uniandes.edu.co/" }
+      "fuente": { "texto": "Cambio Colombia - Propuestas seguridad, economía y salud", "url": "https://cambiocolombia.com/poder/articulo/2026/1/propuestas-candidatos-presidenciales-elecciones-2026-seguridad-economia-salud/" }
     },
     "educacion": {
       "resumen": "Educación pública gratuita y de calidad, aumento del presupuesto para universidades públicas.",
       "detalles": [
-        { "punto": "Gratuidad en la educación superior pública", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } },
-        { "punto": "Aumento de presupuesto para universidades públicas", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+        { "punto": "Gratuidad en la educación superior pública", "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda y qué propone", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" } },
+        { "punto": "Aumento de presupuesto para universidades públicas", "fuente": { "texto": "Noveno Mensaje Programático - Iván Cepeda", "url": "https://ivancepedacastro.com/noveno-mensaje-programatico/" } }
       ],
-      "fuente": { "texto": "Programa del Pacto Histórico", "url": "https://ivancepedacastro.com/" }
+      "fuente": { "texto": "Noveno Mensaje Programático - Sitio oficial", "url": "https://ivancepedacastro.com/noveno-mensaje-programatico/" }
     },
     "medioAmbiente": {
-      "resumen": "Gestión pública del agua, transición energética y protección de ecosistemas estratégicos.",
+      "resumen": "Gestión pública del agua como derecho fundamental, prohibición del fracking, transición energética y protección de ecosistemas estratégicos.",
       "detalles": [
-        { "punto": "Agua como derecho fundamental con gestión pública", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
-        { "punto": "Transición energética acelerada, reducción de dependencia en hidrocarburos", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Protección de páramos y selvas como política de Estado", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+        { "punto": "Agua como derecho fundamental con gestión pública (Proyecto de Acto Legislativo radicado en Senado)", "fuente": { "texto": "Senado - PAL 28-21 Agua", "url": "https://leyes.senado.gov.co/proyectos/images/documentos/Textos%20Radicados/proyectos%20de%20ley/2020%20-%202021/PAL%2028-21%20Agua.pdf" } },
+        { "punto": "Prohibición del fracking como política de Estado", "fuente": { "texto": "Valora Analitik - Propuestas económicas Cepeda", "url": "https://www.valoraanalitik.com/ivan-cepeda-destapa-propuestas-economicas/" } },
+        { "punto": "Protección de páramos y selvas como política de Estado", "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda y qué propone", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" } }
       ],
-      "fuente": { "texto": "Proyectos de ley presentados", "url": "https://congresovisible.uniandes.edu.co/" }
+      "fuente": { "texto": "Congreso Visible - Autorías Iván Cepeda", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/autorias/ivan-cepeda-castro/2395/" }
     },
     "paz": {
-      "resumen": "Defensor del Acuerdo de Paz de 2016. Impulsor de la paz total y la justicia transicional.",
+      "resumen": "Defensor del Acuerdo de Paz de 2016. Facilitador en negociaciones con FARC y ELN. Impulsor de la paz total y la justicia transicional.",
       "detalles": [
-        { "punto": "Implementación plena del Acuerdo de Paz con las FARC", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } },
-        { "punto": "Continuidad de la política de paz total", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Fortalecimiento de la JEP y la Comisión de la Verdad", "fuente": { "texto": "CNN en Español", "url": "https://cnnespanol.cnn.com/" } }
+        { "punto": "Implementación plena del Acuerdo de Paz de La Habana con las FARC", "fuente": { "texto": "La Silla Vacía - 16 años de Cepeda en el Congreso", "url": "https://www.lasillavacia.com/silla-nacional/los-16-anos-de-ivan-cepeda-en-el-congreso-uribe-acuerdo-farc-y-paz-total/" } },
+        { "punto": "Continuidad de la política de paz total y negociaciones con el ELN", "fuente": { "texto": "Segurilatam - Propuestas seguridad candidatos 2026", "url": "https://www.segurilatam.com/actualidad/elecciones-presidenciales-colombia-2026-propuestas-de-seguridad-de-los-candidatos_20260311.html" } },
+        { "punto": "Convocatoria a un diálogo nacional como primera medida de gobierno", "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda y qué propone", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" } }
       ],
-      "fuente": { "texto": "Trayectoria legislativa", "url": "https://congresovisible.uniandes.edu.co/" }
+      "fuente": { "texto": "La Silla Vacía - Trayectoria de Iván Cepeda", "url": "https://www.lasillavacia.com/silla-nacional/los-16-anos-de-ivan-cepeda-en-el-congreso-uribe-acuerdo-farc-y-paz-total/" }
     },
     "gobernanza": {
-      "resumen": "Reducción de salarios altos en el sector público, lucha contra la corrupción y mayor participación ciudadana.",
+      "resumen": "Reducción de salarios de congresistas y altos funcionarios, lucha contra la corrupción y mayor participación ciudadana.",
       "detalles": [
-        { "punto": "Tope salarial para altos funcionarios del Estado", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
-        { "punto": "Fortalecimiento de mecanismos de participación ciudadana", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+        { "punto": "Proyecto para reducir en un 50% los salarios de los congresistas", "fuente": { "texto": "Senado - Proyecto reducción salarial congresistas", "url": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/6180-senadora-sandra-jaimes-coautora-del-proyecto-del-senador-ivan-cepeda-para-reducir-en-un-50-los-salarios-de-los-congresistas" } },
+        { "punto": "Posibilidad de Asamblea Nacional Constituyente por consenso para reformas estructurales", "fuente": { "texto": "Valora Analitik - Propuestas económicas Cepeda", "url": "https://www.valoraanalitik.com/ivan-cepeda-destapa-propuestas-economicas/" } }
       ],
-      "fuente": { "texto": "Proyectos de ley", "url": "https://congresovisible.uniandes.edu.co/" }
+      "fuente": { "texto": "Senado - Proyecto reducción salarios", "url": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/6180-senadora-sandra-jaimes-coautora-del-proyecto-del-senador-ivan-cepeda-para-reducir-en-un-50-los-salarios-de-los-congresistas" }
     },
     "tierras": {
-      "resumen": "Reforma agraria integral con redistribución de tierras improductivas y apoyo al campesinado.",
+      "resumen": "Revolución agraria: redistribución de tierras improductivas, reforma rural integral y apoyo al campesinado.",
       "detalles": [
-        { "punto": "Redistribución de tierras improductivas a campesinos", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } },
-        { "punto": "Implementación del punto 1 del Acuerdo de Paz (Reforma Rural Integral)", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Creación de zonas de reserva campesina", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+        { "punto": "Redistribución de tierras improductivas a campesinos dentro de una 'revolución agraria'", "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda y qué propone", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" } },
+        { "punto": "Implementación del punto 1 del Acuerdo de Paz (Reforma Rural Integral)", "fuente": { "texto": "La Silla Vacía - 16 años de Cepeda en el Congreso", "url": "https://www.lasillavacia.com/silla-nacional/los-16-anos-de-ivan-cepeda-en-el-congreso-uribe-acuerdo-farc-y-paz-total/" } },
+        { "punto": "Sustitución de economías ilícitas por economías productivas en territorios", "fuente": { "texto": "Noveno Mensaje Programático - Iván Cepeda", "url": "https://ivancepedacastro.com/noveno-mensaje-programatico/" } }
       ],
-      "fuente": { "texto": "Acuerdo de Paz - Punto 1", "url": "https://www.jep.gov.co/" }
+      "fuente": { "texto": "CNN en Español - Propuestas Iván Cepeda", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" }
     }
   },
   "redesSociales": {

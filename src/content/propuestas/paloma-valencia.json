@@ -9,34 +9,34 @@
       "legislatura": "2018-2022",
       "descripcion": "Proyecto para reducir el tamaño del Congreso de la República, eliminando curules para hacer más eficiente el legislativo.",
       "coautores": ["Centro Democrático"],
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+      "fuente": { "texto": "Congreso Visible - Perfil Paloma Valencia", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/paloma-susana-valencia-laserna/9535/" }
     },
     {
-      "titulo": "Cadena perpetua para violadores de niños",
+      "titulo": "Cadena perpetua revisable para violadores de menores (Acto Legislativo 01 de 2020)",
       "tipo": "Proyecto de Acto Legislativo",
       "estado": "aprobado",
       "categoria": "seguridad",
       "legislatura": "2018-2022",
-      "descripcion": "Acto legislativo que permite la cadena perpetua revisable para violadores y asesinos de menores de edad.",
-      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+      "descripcion": "Acto legislativo que reformó el artículo 34 de la Constitución para permitir la prisión perpetua revisable para violadores y asesinos de menores de edad. Fue posteriormente declarado inexequible por la Corte Constitucional en 2021.",
+      "fuente": { "texto": "Senado - Aprobación prisión perpetua", "url": "https://www.senado.gov.co/index.php/el-senado/noticias/1343-luego-de-cuatro-dias-de-intensos-debates-fue-aprobada-en-comision-primera-prision-perpetua-para-violadores-de-ninos" }
     },
     {
-      "titulo": "Reforma al SENA",
+      "titulo": "Ley Escalera de la Formalidad (Ley 2254 de 2022)",
       "tipo": "Proyecto de Ley",
-      "estado": "en tramite",
-      "categoria": "educacion",
-      "legislatura": "2022-2026",
-      "descripcion": "Modernización del Servicio Nacional de Aprendizaje para articular la formación técnica con las necesidades del sector productivo.",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+      "estado": "aprobado",
+      "categoria": "economia",
+      "legislatura": "2018-2022",
+      "descripcion": "Ley que crea la Escalera de la Formalidad para facilitar la formalización gradual de micro, pequeñas y medianas empresas con incentivos progresivos.",
+      "fuente": { "texto": "Cámara de Representantes - Escalera de la Formalidad", "url": "https://www.camara.gov.co/escalera-de-la-formalidad" }
     },
     {
-      "titulo": "Ley de seguridad ciudadana",
+      "titulo": "Ley de la Panela (Ley 2005 de 2019)",
       "tipo": "Proyecto de Ley",
-      "estado": "en tramite",
-      "categoria": "seguridad",
-      "legislatura": "2022-2026",
-      "descripcion": "Endurecimiento de penas para delitos de alto impacto y fortalecimiento de la capacidad operativa de la Policía Nacional.",
-      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+      "estado": "aprobado",
+      "categoria": "economia",
+      "legislatura": "2018-2022",
+      "descripcion": "Ley que genera incentivos para calidad, promoción del consumo y comercialización de panela y sus derivados, así como la conversión y formalización de trapiches en Colombia.",
+      "fuente": { "texto": "Sitio oficial Paloma Valencia - Leyes aprobadas", "url": "https://www.palomavalencia.com/leyes.html" }
     }
   ]
 }

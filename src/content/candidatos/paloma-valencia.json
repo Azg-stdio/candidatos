@@ -1,23 +1,23 @@
 {
   "nombre": "Paloma Valencia Laserna",
   "slug": "paloma-valencia",
-  "fechaNacimiento": "1977-05-05",
+  "fechaNacimiento": "1978-01-19",
   "lugarNacimiento": "Popayán, Cauca",
   "partido": "Centro Democrático",
   "coalicion": "Gran Consulta por Colombia",
   "formulaVicepresidencial": "Juan Daniel Oviedo",
   "foto": "/candidatos/paloma-valencia.svg",
-  "resumen": "Senadora de la República desde 2014 por el Centro Democrático. Ganó la Gran Consulta por Colombia el 8 de marzo de 2026 con más de 2,2 millones de votos. Abogada y escritora, ha centrado su agenda legislativa en temas de seguridad, economía y reforma del Estado.",
+  "resumen": "Senadora de la República desde 2014 por el Centro Democrático. Ganó la Gran Consulta por Colombia el 8 de marzo de 2026 con más de 3,2 millones de votos. Abogada, filósofa y escritora, ha centrado su agenda legislativa en temas de seguridad, economía y formalización empresarial.",
   "educacion": [
     {
-      "titulo": "Abogada",
-      "institucion": "Pontificia Universidad Javeriana",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/paloma-valencia-laserna/10488/" }
+      "titulo": "Abogada y Filósofa, con especialización en Economía",
+      "institucion": "Universidad de los Andes",
+      "fuente": { "texto": "Congreso Visible - Perfil Paloma Valencia", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/paloma-susana-valencia-laserna/9535/" }
     },
     {
       "titulo": "Maestría en Escritura Creativa",
-      "institucion": "Universidad Nacional de Colombia",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/paloma-valencia-laserna/10488/" }
+      "institucion": "New York University (NYU)",
+      "fuente": { "texto": "La Silla Vacía - Quién es Paloma Valencia", "url": "https://www.lasillavacia.com/quien-es-quien/paloma-valencia-laserna/" }
     }
   ],
   "cargos": [
@@ -25,86 +25,86 @@
       "cargo": "Senadora de la República",
       "periodo": "2014 - presente",
       "entidad": "Senado de Colombia",
-      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+      "fuente": { "texto": "Senado de Colombia - Perfil Paloma Valencia", "url": "https://www.senado.gov.co/index.php/valencia-laserna-paloma-susana" }
     },
     {
       "cargo": "Candidata presidencial",
       "periodo": "2026",
       "entidad": "Gran Consulta por Colombia",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "fuente": { "texto": "El Tiempo - Resultados consultas presidenciales 2026", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/resultados-de-las-consultas-presidenciales-2026-siga-el-minuto-a-minuto-de-quienes-fueron-los-elegidos-3538324" }
     }
   ],
   "posiciones": {
     "economia": {
-      "resumen": "Promueve incentivos a la empresa privada, formalización laboral y reducción de impuestos para generar empleo.",
+      "resumen": "Promueve incentivos a la empresa privada, formalización laboral mediante la Ley Escalera de la Formalidad, y reducción de carga tributaria para micro y pequeñas empresas.",
       "detalles": [
-        { "punto": "Reducción de impuestos para pequeñas y medianas empresas", "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" } },
-        { "punto": "Formalización laboral como prioridad económica", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } },
-        { "punto": "Impulso a la economía naranja y emprendimiento", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+        { "punto": "Reducción de carga tributaria para micro y pequeñas empresas que permita creación de empleo", "fuente": { "texto": "Infobae - Propuestas presidenciales Paloma Valencia", "url": "https://www.infobae.com/colombia/2026/03/08/paloma-valencia-gano-la-gran-consulta-por-colombia-estas-son-sus-propuestas-presidenciales/" } },
+        { "punto": "Formalización laboral gradual a través de la Ley Escalera de la Formalidad (Ley 2254 de 2022)", "fuente": { "texto": "Sitio oficial - Leyes aprobadas", "url": "https://www.palomavalencia.com/leyes.html" } },
+        { "punto": "Diversificación productiva, acceso a nuevas tecnologías y reducción de barreras para emprendedores", "fuente": { "texto": "El Tiempo - Propuestas presidenciales", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/paloma-valencia-gana-la-gran-consulta-estas-son-las-propuestas-presidenciales-de-la-candidata-del-centro-democratico-3538498" } }
       ],
-      "fuente": { "texto": "Sitio oficial de campaña", "url": "https://palomavalencia.com/" }
+      "fuente": { "texto": "Propuestas de campaña - Paloma Valencia y Juan Daniel Oviedo", "url": "https://lakalle.bluradio.com/noticias/nacion/propuestas-paloma-valencia-juan-daniel-oviedo-elecciones-presidenciales2026-so35" }
     },
     "seguridad": {
-      "resumen": "Estrategia de seguridad '4R': Retomar, Recuperar, Reconstruir, Reconciliar. Mano firme contra el crimen organizado.",
+      "resumen": "Estrategia de seguridad '4R': Reducir ingresos ilegales, Reforzar la Fuerza Pública, Re-vincular comunidades, Restaurar la legalidad.",
       "detalles": [
-        { "punto": "Fortalecimiento de las Fuerzas Armadas y la Policía Nacional", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Combate frontal al narcotráfico y minería ilegal", "fuente": { "texto": "Infobae Colombia", "url": "https://www.infobae.com/colombia/" } },
-        { "punto": "Rechazo a negociaciones con grupos armados sin condiciones", "fuente": { "texto": "CNN en Español", "url": "https://cnnespanol.cnn.com/" } }
+        { "punto": "Reducir ingresos de economías ilegales mediante acciones contra narcotráfico, minería ilegal e inteligencia financiera", "fuente": { "texto": "Sitio oficial - Las 4R de la seguridad", "url": "https://palomavalencia.com/propuestas/247-las-4-r-de-la-seguridad.html" } },
+        { "punto": "Fortalecimiento de la Fuerza Pública con tecnología y cooperación internacional tipo Plan Colombia", "fuente": { "texto": "Segurilatam - Propuestas de seguridad Paloma Valencia", "url": "https://www.segurilatam.com/actualidad/quien-es-paloma-valencia-y-que-propone-para-mejorar-la-seguridad-en-colombia_20251218.html" } },
+        { "punto": "Descarta nuevas negociaciones de paz y propone cárcel para grupos armados", "fuente": { "texto": "CNN en Español - Paloma Valencia descarta negociaciones", "url": "https://cnnespanol.cnn.com/2026/03/11/colombia/paloma-valencia-nuevas-negociaciones-paz-grupos-armados-conclusiones-orix" } }
       ],
-      "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" }
+      "fuente": { "texto": "El Nuevo Siglo - Plan 4R de seguridad", "url": "https://www.elnuevosiglo.com.co/nacion/paloma-valencia-lanza-plan-las-4r-para-recuperar-la-seguridad-del-pais" }
     },
     "salud": {
       "resumen": "Reforma al sistema de salud manteniendo la participación del sector privado, mejorando la cobertura y calidad.",
       "detalles": [
-        { "punto": "Mantener el modelo de aseguramiento con mejoras en calidad", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
-        { "punto": "Mayor inversión en infraestructura hospitalaria rural", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } }
+        { "punto": "Mantener el modelo de aseguramiento con mejoras en calidad y cobertura", "fuente": { "texto": "Infobae - Propuestas presidenciales", "url": "https://www.infobae.com/colombia/2026/03/08/paloma-valencia-gano-la-gran-consulta-por-colombia-estas-son-sus-propuestas-presidenciales/" } },
+        { "punto": "Mayor inversión en infraestructura hospitalaria rural", "fuente": { "texto": "El Tiempo - Propuestas presidenciales", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/paloma-valencia-gana-la-gran-consulta-estas-son-las-propuestas-presidenciales-de-la-candidata-del-centro-democratico-3538498" } }
       ],
-      "fuente": { "texto": "Debates senatoriales", "url": "https://www.senado.gov.co/" }
+      "fuente": { "texto": "Infobae - Propuestas Paloma Valencia", "url": "https://www.infobae.com/colombia/2026/03/08/paloma-valencia-gano-la-gran-consulta-por-colombia-estas-son-sus-propuestas-presidenciales/" }
     },
     "educacion": {
-      "resumen": "Reforma del SENA, fortalecimiento de la educación técnica y tecnológica vinculada al sector productivo.",
+      "resumen": "Fortalecimiento de la educación técnica y tecnológica vinculada al sector productivo. Autora de la Ley de la Panela para formalizar el sector.",
       "detalles": [
-        { "punto": "Modernización y reforma integral del SENA", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
-        { "punto": "Articulación entre educación superior y mercado laboral", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } }
+        { "punto": "Articulación entre educación técnica, tecnológica y las necesidades del sector productivo", "fuente": { "texto": "El Tiempo - Propuestas presidenciales", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/paloma-valencia-gana-la-gran-consulta-estas-son-las-propuestas-presidenciales-de-la-candidata-del-centro-democratico-3538498" } },
+        { "punto": "Programa Casa Semilla: viviendas iniciales ampliables con subsidios y créditos blandos", "fuente": { "texto": "Infobae - Propuestas presidenciales", "url": "https://www.infobae.com/colombia/2026/03/08/paloma-valencia-gano-la-gran-consulta-por-colombia-estas-son-sus-propuestas-presidenciales/" } }
       ],
-      "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" }
+      "fuente": { "texto": "Infobae - Propuestas Paloma Valencia", "url": "https://www.infobae.com/colombia/2026/03/08/paloma-valencia-gano-la-gran-consulta-por-colombia-estas-son-sus-propuestas-presidenciales/" }
     },
     "medioAmbiente": {
       "resumen": "Equilibrio entre desarrollo económico y protección ambiental, con énfasis en desarrollo sostenible.",
       "detalles": [
-        { "punto": "Regulación de la minería con estándares ambientales", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } },
-        { "punto": "Incentivos a energías renovables sin prohibir hidrocarburos", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } }
+        { "punto": "Regulación de la minería con estándares ambientales", "fuente": { "texto": "La Silla Vacía - Perfil Paloma Valencia", "url": "https://www.lasillavacia.com/quien-es-quien/paloma-valencia-laserna/" } },
+        { "punto": "Incentivos a energías renovables sin prohibir hidrocarburos", "fuente": { "texto": "El Tiempo - Propuestas presidenciales", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/paloma-valencia-gana-la-gran-consulta-estas-son-las-propuestas-presidenciales-de-la-candidata-del-centro-democratico-3538498" } }
       ],
-      "fuente": { "texto": "Debates en Senado", "url": "https://www.senado.gov.co/" }
+      "fuente": { "texto": "Infobae - Propuestas Paloma Valencia", "url": "https://www.infobae.com/colombia/2026/03/08/paloma-valencia-gano-la-gran-consulta-por-colombia-estas-son-sus-propuestas-presidenciales/" }
     },
     "paz": {
-      "resumen": "Crítica al Acuerdo de Paz de 2016. Propone ajustes al sistema de justicia transicional y endurecimiento de condiciones.",
+      "resumen": "Crítica al Acuerdo de Paz de 2016 y a la 'paz total'. Propone cárcel para grupos armados y endurecimiento de condiciones.",
       "detalles": [
-        { "punto": "Revisión de los acuerdos de paz con las FARC", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Oposición a la 'paz total' del gobierno Petro", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } },
-        { "punto": "Exigencia de verdad y reparación efectiva a las víctimas", "fuente": { "texto": "CNN en Español", "url": "https://cnnespanol.cnn.com/" } }
+        { "punto": "Descarta nuevas negociaciones de paz con grupos armados", "fuente": { "texto": "CNN en Español - Paloma Valencia descarta negociaciones", "url": "https://cnnespanol.cnn.com/2026/03/11/colombia/paloma-valencia-nuevas-negociaciones-paz-grupos-armados-conclusiones-orix" } },
+        { "punto": "Oposición a la 'paz total' del gobierno Petro", "fuente": { "texto": "Segurilatam - Propuestas de seguridad candidatos 2026", "url": "https://www.segurilatam.com/actualidad/elecciones-presidenciales-colombia-2026-propuestas-de-seguridad-de-los-candidatos_20260311.html" } },
+        { "punto": "Restaurar la legalidad con presencia institucional en territorios y eficiencia judicial", "fuente": { "texto": "Sitio oficial - Las 4R de la seguridad", "url": "https://palomavalencia.com/propuestas/247-las-4-r-de-la-seguridad.html" } }
       ],
-      "fuente": { "texto": "Historial legislativo", "url": "https://congresovisible.uniandes.edu.co/" }
+      "fuente": { "texto": "CNN en Español - Paloma Valencia y la paz", "url": "https://cnnespanol.cnn.com/2026/03/11/colombia/paloma-valencia-nuevas-negociaciones-paz-grupos-armados-conclusiones-orix" }
     },
     "gobernanza": {
       "resumen": "Reducción del tamaño del Congreso y reforma política para mayor eficiencia del Estado.",
       "detalles": [
-        { "punto": "Proyecto de ley para reducir el número de congresistas", "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" } },
-        { "punto": "Eliminación de privilegios y reducción de burocracia", "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" } }
+        { "punto": "Proyecto de acto legislativo para reducir el número de congresistas", "fuente": { "texto": "Congreso Visible - Autorías Paloma Valencia", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/paloma-susana-valencia-laserna/9535/" } },
+        { "punto": "Eliminación de privilegios y reducción de burocracia estatal", "fuente": { "texto": "El Tiempo - Propuestas presidenciales", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/paloma-valencia-gana-la-gran-consulta-estas-son-las-propuestas-presidenciales-de-la-candidata-del-centro-democratico-3538498" } }
       ],
-      "fuente": { "texto": "Programa de campaña", "url": "https://palomavalencia.com/" }
+      "fuente": { "texto": "Sitio oficial - Proyectos de ley", "url": "https://www.palomavalencia.com/proyectos.html" }
     },
     "tierras": {
-      "resumen": "Enfoque en titulación de tierras y productividad agrícola, sin expropiación.",
+      "resumen": "Enfoque en titulación de tierras y productividad agrícola, sin expropiación. Infraestructura rural como prioridad.",
       "detalles": [
-        { "punto": "Formalización de la propiedad rural", "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" } },
-        { "punto": "Acceso a crédito y tecnología para campesinos", "fuente": { "texto": "La Silla Vacía", "url": "https://www.lasillavacia.com/" } }
+        { "punto": "Formalización de la propiedad rural y titulación de tierras", "fuente": { "texto": "El Tiempo - Propuestas presidenciales", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/paloma-valencia-gana-la-gran-consulta-estas-son-las-propuestas-presidenciales-de-la-candidata-del-centro-democratico-3538498" } },
+        { "punto": "Acceso a crédito y tecnología para campesinos, infraestructura rural", "fuente": { "texto": "Infobae - Propuestas presidenciales", "url": "https://www.infobae.com/colombia/2026/03/08/paloma-valencia-gano-la-gran-consulta-por-colombia-estas-son-sus-propuestas-presidenciales/" } }
       ],
-      "fuente": { "texto": "Debates en Senado", "url": "https://www.senado.gov.co/" }
+      "fuente": { "texto": "El Tiempo - Propuestas Paloma Valencia", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/paloma-valencia-gana-la-gran-consulta-estas-son-las-propuestas-presidenciales-de-la-candidata-del-centro-democratico-3538498" }
     }
   },
   "redesSociales": {
-    "twitter": "https://x.com/PalomaValencia",
+    "twitter": "https://x.com/PalomaValenciaL",
     "instagram": "https://www.instagram.com/palomavalenciala/",
     "facebook": "https://www.facebook.com/PalomaValenciaLaserna/",
     "sitioWeb": "https://palomavalencia.com/"

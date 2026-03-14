@@ -2,53 +2,67 @@
   "candidatoSlug": "paloma-valencia",
   "eventos": [
     {
-      "fecha": "1977-05-05",
+      "fecha": "1978-01-19",
       "tipo": "personal",
       "titulo": "Nacimiento",
-      "descripcion": "Nace en Popayán, Cauca, Colombia.",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/paloma-valencia-laserna/10488/" }
+      "descripcion": "Nace en Popayán, Cauca, Colombia. Nieta del expresidente Guillermo León Valencia y de Mario Laserna, fundador de la Universidad de los Andes.",
+      "fuente": { "texto": "La Silla Vacía - Quién es Paloma Valencia", "url": "https://www.lasillavacia.com/quien-es-quien/paloma-valencia-laserna/" }
     },
     {
       "fecha": "2014-03-09",
       "tipo": "politico",
-      "titulo": "Elegida Senadora",
-      "descripcion": "Es elegida Senadora de la República por el Centro Democrático en las elecciones legislativas de 2014.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "titulo": "Elegida Senadora por primera vez",
+      "descripcion": "Es elegida Senadora de la República por el Centro Democrático en las elecciones legislativas de 2014, como parte de la lista cerrada liderada por Álvaro Uribe.",
+      "fuente": { "texto": "Congreso Visible - Perfil Paloma Valencia", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/paloma-susana-valencia-laserna/9535/" }
     },
     {
       "fecha": "2018-03-11",
       "tipo": "politico",
       "titulo": "Reelegida Senadora",
       "descripcion": "Es reelegida como Senadora de la República por el Centro Democrático para el periodo 2018-2022.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "fuente": { "texto": "Congreso Visible - Perfil Paloma Valencia", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/paloma-susana-valencia-laserna/9535/" }
     },
     {
-      "fecha": "2020-06-01",
+      "fecha": "2019-07-11",
       "tipo": "legislativo",
-      "titulo": "Cadena perpetua para violadores de niños",
-      "descripcion": "Impulsa exitosamente el acto legislativo que permite la cadena perpetua revisable para violadores y asesinos de menores.",
-      "fuente": { "texto": "Senado de Colombia", "url": "https://www.senado.gov.co/" }
+      "titulo": "Ley de la Panela (Ley 2005 de 2019)",
+      "descripcion": "Se aprueba la Ley de la Panela de su autoría, que genera incentivos para la calidad y formalización del sector panelero.",
+      "fuente": { "texto": "Sitio oficial Paloma Valencia - Leyes aprobadas", "url": "https://www.palomavalencia.com/leyes.html" }
+    },
+    {
+      "fecha": "2020-07-16",
+      "tipo": "legislativo",
+      "titulo": "Cadena perpetua para violadores de menores",
+      "descripcion": "Se aprueba el Acto Legislativo 01 de 2020 que reforma el artículo 34 de la Constitución para permitir la prisión perpetua revisable para violadores de menores. Fue posteriormente declarado inexequible por la Corte Constitucional.",
+      "fuente": { "texto": "Senado - Aprobación prisión perpetua violadores de niños", "url": "https://www.senado.gov.co/index.php/el-senado/noticias/1343-luego-de-cuatro-dias-de-intensos-debates-fue-aprobada-en-comision-primera-prision-perpetua-para-violadores-de-ninos" }
     },
     {
       "fecha": "2022-03-13",
       "tipo": "politico",
       "titulo": "Tercera elección al Senado",
-      "descripcion": "Es elegida por tercera vez como Senadora para el periodo 2022-2026.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "descripcion": "Es elegida por tercera vez consecutiva como Senadora para el periodo 2022-2026.",
+      "fuente": { "texto": "Congreso Visible - Perfil Paloma Valencia", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/paloma-susana-valencia-laserna/9535/" }
     },
     {
-      "fecha": "2025-09-01",
-      "tipo": "politico",
-      "titulo": "Anuncia candidatura presidencial",
-      "descripcion": "Anuncia oficialmente su precandidatura a la Presidencia de la República por el Centro Democrático.",
-      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+      "fecha": "2022-07-15",
+      "tipo": "legislativo",
+      "titulo": "Ley Escalera de la Formalidad (Ley 2254 de 2022)",
+      "descripcion": "Se aprueba la Ley Escalera de la Formalidad de su autoría, que facilita la formalización gradual de micro, pequeñas y medianas empresas.",
+      "fuente": { "texto": "Cámara de Representantes - Escalera de la Formalidad", "url": "https://www.camara.gov.co/escalera-de-la-formalidad" }
     },
     {
       "fecha": "2026-03-08",
       "tipo": "politico",
       "titulo": "Gana la Gran Consulta por Colombia",
-      "descripcion": "Obtiene más de 2,2 millones de votos en la Gran Consulta por Colombia, superando a otros precandidatos de la coalición de centro-derecha.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "descripcion": "Obtiene 3.216.811 votos (55,1%) en la Gran Consulta por Colombia, superando a Juan Daniel Oviedo, Juan Manuel Galán y los demás precandidatos de la coalición de centro-derecha.",
+      "fuente": { "texto": "El Tiempo - Resultados consultas presidenciales 2026", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/resultados-de-las-consultas-presidenciales-2026-siga-el-minuto-a-minuto-de-quienes-fueron-los-elegidos-3538324" }
+    },
+    {
+      "fecha": "2026-03-12",
+      "tipo": "politico",
+      "titulo": "Juan Daniel Oviedo confirma como fórmula vicepresidencial",
+      "descripcion": "Confirma a Juan Daniel Oviedo, segundo en la Gran Consulta con más de 1,2 millones de votos, como su fórmula vicepresidencial para la primera vuelta presidencial.",
+      "fuente": { "texto": "Infobae - Oviedo fórmula vicepresidencial de Valencia", "url": "https://www.infobae.com/colombia/2026/03/12/paloma-valencia-ya-tiene-formula-vicepresidencial-juan-daniel-oviedo-sera-su-companero-en-primera-vuelta/" }
     }
   ]
 }

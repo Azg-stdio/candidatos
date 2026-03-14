@@ -2,67 +2,81 @@
   "candidatoSlug": "ivan-cepeda",
   "eventos": [
     {
-      "fecha": "1962-02-01",
+      "fecha": "1962-10-24",
       "tipo": "personal",
       "titulo": "Nacimiento",
-      "descripcion": "Nace en Bogotá, Colombia. Su padre, Manuel Cepeda Vargas, fue senador de la Unión Patriótica asesinado en 1994.",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/congresistas/ivan-cepeda-castro/8808/" }
+      "descripcion": "Nace en Bogotá, Colombia. Su padre, Manuel Cepeda Vargas, fue senador de la Unión Patriótica.",
+      "fuente": { "texto": "CNN en Español - Quién es Iván Cepeda", "url": "https://cnnespanol.cnn.com/2025/10/27/colombia/quien-es-ivan-cepeda-propuestas-elecciones-2026-orix" }
     },
     {
       "fecha": "1994-08-09",
       "tipo": "personal",
-      "titulo": "Asesinato de su padre",
-      "descripcion": "Su padre, el senador Manuel Cepeda Vargas de la Unión Patriótica, es asesinado. Este evento marca profundamente su vida y activismo por los derechos humanos.",
-      "fuente": { "texto": "El Espectador", "url": "https://www.elespectador.com/" }
+      "titulo": "Asesinato de su padre Manuel Cepeda Vargas",
+      "descripcion": "Su padre, el senador Manuel Cepeda Vargas de la Unión Patriótica, es asesinado en Bogotá por agentes del Estado en complicidad con paramilitares. La Corte Interamericana de Derechos Humanos condenó a Colombia por este crimen en 2010.",
+      "fuente": { "texto": "Infobae - Asesinato de Manuel Cepeda Vargas", "url": "https://www.infobae.com/colombia/2025/04/16/asi-fue-el-asesinato-de-manuel-cepeda-vargas-el-padre-del-senador-ivan-cepeda-gustavo-petro-anuncio-la-recaptura-del-exmilitar-condenado-por-el-crimen/" }
     },
     {
       "fecha": "2010-03-14",
       "tipo": "politico",
       "titulo": "Elegido Representante a la Cámara",
       "descripcion": "Es elegido Representante a la Cámara por Bogotá, representando al Polo Democrático Alternativo.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "fuente": { "texto": "Congreso Visible - Perfil Iván Cepeda", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/ivan-cepeda-castro/2395/" }
     },
     {
       "fecha": "2014-03-09",
       "tipo": "politico",
       "titulo": "Elegido Senador",
       "descripcion": "Es elegido Senador de la República por el Polo Democrático Alternativo.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "fuente": { "texto": "Congreso Visible - Perfil Iván Cepeda", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/ivan-cepeda-castro/2395/" }
     },
     {
       "fecha": "2016-11-24",
       "tipo": "politico",
-      "titulo": "Acuerdo de Paz",
-      "descripcion": "Participa activamente en el proceso de paz con las FARC como defensor del acuerdo en el Congreso.",
-      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+      "titulo": "Acuerdo de Paz con las FARC",
+      "descripcion": "Participa activamente como facilitador en el proceso de paz con las FARC-EP desde 2012. El acuerdo final se firma en 2016 y Cepeda defiende su implementación en el Congreso.",
+      "fuente": { "texto": "La Silla Vacía - 16 años de Cepeda en el Congreso", "url": "https://www.lasillavacia.com/silla-nacional/los-16-anos-de-ivan-cepeda-en-el-congreso-uribe-acuerdo-farc-y-paz-total/" }
     },
     {
       "fecha": "2018-03-11",
       "tipo": "politico",
       "titulo": "Reelegido Senador",
       "descripcion": "Es reelegido como Senador de la República para el periodo 2018-2022.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "fuente": { "texto": "Congreso Visible - Perfil Iván Cepeda", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/ivan-cepeda-castro/2395/" }
     },
     {
-      "fecha": "2019-07-01",
+      "fecha": "2019-07-11",
       "tipo": "legislativo",
-      "titulo": "Ley Ana Cecilia Niño (Prohibición del asbesto)",
-      "descripcion": "Se aprueba la Ley 1968 de 2019 que prohíbe el uso del asbesto en Colombia, proyecto impulsado por Cepeda.",
-      "fuente": { "texto": "Congreso Visible", "url": "https://congresovisible.uniandes.edu.co/" }
+      "titulo": "Ley Ana Cecilia Niño - Prohibición del asbesto (Ley 1968 de 2019)",
+      "descripcion": "Se aprueba la Ley 1968 de 2019 que prohíbe el uso del asbesto en Colombia, proyecto impulsado por Cepeda para proteger la salud pública.",
+      "fuente": { "texto": "Congreso Visible - Proyecto Ley Ana Cecilia Niño", "url": "https://congresovisible.uniandes.edu.co/proyectos-de-ley/ppor-el-cual-se-prohibe-el-uso-de-asbesto-en-el-territorio-nacional-y-se-establecen-garantias-de-proteccion-a-la-salud-de-los-colombianos-frente-a-sustancias-nocivas-ana-cecilia-nino-prohibe-el-uso-de-asbesto-ley-ana-cecilia-nino/8969/" }
     },
     {
       "fecha": "2022-03-13",
       "tipo": "politico",
-      "titulo": "Tercera elección al Senado",
-      "descripcion": "Es elegido Senador por tercera vez, ahora como parte del Pacto Histórico.",
-      "fuente": { "texto": "Registraduría Nacional", "url": "https://www.registraduria.gov.co/" }
+      "titulo": "Tercera elección al Senado con el Pacto Histórico",
+      "descripcion": "Es elegido Senador por tercera vez, ahora como parte de la coalición Pacto Histórico que lleva a Gustavo Petro a la presidencia.",
+      "fuente": { "texto": "Congreso Visible - Perfil Iván Cepeda", "url": "https://congresovisible.uniandes.edu.co/congresistas/perfil/ivan-cepeda-castro/2395/" }
     },
     {
-      "fecha": "2026-02-01",
+      "fecha": "2025-10-26",
       "tipo": "politico",
-      "titulo": "Gana consulta del Pacto Histórico",
-      "descripcion": "Gana la consulta interna del Pacto Histórico como candidato presidencial, con Aída Quilcué como fórmula vicepresidencial.",
-      "fuente": { "texto": "El Tiempo", "url": "https://www.eltiempo.com/" }
+      "titulo": "Gana la consulta del Pacto Histórico",
+      "descripcion": "Gana la consulta interna del Pacto Histórico con 1.186.095 votos (64,71%), derrotando a Carolina Corcho. Se convierte en candidato presidencial de la izquierda para 2026.",
+      "fuente": { "texto": "CNN en Español - Cepeda gana consulta Pacto Histórico", "url": "https://cnnespanol.cnn.com/2025/10/26/colombia/ivan-cepeda-candidato-presidencial-pacto-historico-efe" }
+    },
+    {
+      "fecha": "2026-03-09",
+      "tipo": "politico",
+      "titulo": "Anuncia a Aída Quilcué como fórmula vicepresidencial",
+      "descripcion": "Anuncia a la senadora indígena Aída Quilcué, líder del pueblo Nasa y consejera del CRIC, como su fórmula vicepresidencial.",
+      "fuente": { "texto": "El Tiempo - Cepeda anuncia a Quilcué como fórmula VP", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/ivan-cepeda-anuncia-a-la-senadora-aida-quilcue-como-su-formula-vicepresidencial-3538806" }
+    },
+    {
+      "fecha": "2026-03-12",
+      "tipo": "politico",
+      "titulo": "Inscripción oficial de candidatura",
+      "descripcion": "Inscribe oficialmente su candidatura presidencial junto con Aída Quilcué ante la Registraduría Nacional.",
+      "fuente": { "texto": "El Tiempo - Cepeda inscribe candidatura", "url": "https://www.eltiempo.com/politica/elecciones-colombia-2026/ivan-cepeda-inscribio-oficialmente-su-candidatura-a-la-presidencia-con-su-formula-la-senadora-indigena-aida-quilcue-3539438" }
     }
   ]
 }
